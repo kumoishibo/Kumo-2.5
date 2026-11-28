@@ -38,24 +38,32 @@ The objective of the dual arm 'A' frame helps distribute the load and brace agai
 ![](Images/Kumo_BetaDrawing.png)
 ### Freestyle vs Racing configuration
 By using a standard 25.5mm camera canopy to sit on the AIO, the platform can be turned to a racing configuration with a cutout on the main plate for a battery strap or re-purpose the standoff holes for mounting a slide in battery bay.
+
 ![](Images/FreestyleVsRacingWeight.jpg)
 
 ### Slam Deck and Center of gravity
 Keeping the center of gravity low with 8-12mm standoffs helps reduce effort in flips. Sweet spot for avoiding battery strikes with props sits around 10-11mm standoff while also providing plenty of room for wire routing. For a tighter fit, 8-9mm standoffs can be used. Photo below is of 11mm standoff.
+
 ![](Images/Center%20of%20Gravity.png)
 ### Printed frame vs Carbon Fiber
 Original test builds used a variety of 3D printed versions yielding varying stiffness and weight. 
 Thickened printed version in PETG-CF to increase stiffness and improve impact resilience. In this version I was still using the stick antenna from BetaFPV
+
 ![](Images/PrintedKumo-Bottom.jpg)
 
 Stubby version of frame cut from 2.5mm Carbon Fiber with RHCP antenna for improved weight and video signal
+
 ![](Images/Kumo-Stubby-Assembled.jpg)
 
 Noise comparison between tunes of 3D printed (blue) and Carbon Fiber (red) variants of frame. The CF frame seemed to produce close to 10dB less noise thus requiring much less filtering  to improve responsiveness.
+
 ![](Images/PETG-CF%20vs%20CarbonFiber.png)
 
 Carbon Fiber Frame base 3mm vs 2.5mm weight:
+
 ![](Images/BaseFrameWeight.jpg)
+
+For some additional details about carbon fiber and lessons learned, I compiled some additional thoughts here:  [Lessons_in_Carbon](Lessons_in_Carbon.md)
 ## [3D_Print_Parts_Accessories](3D_Print_Parts_Accessories.md)
 
 ## Recommended-Setup
@@ -80,9 +88,11 @@ Key considerations for building:
 Betaflight defaults were fairly decent for me, but minor tweaks have helped improve propwash. Carbon fiber frame also was less susceptible to vibrations and required less filters.
 
 PID profile settings are almost stock. I used PIDToolbox and suggestions from [this video](https://www.youtube.com/watch?v=ehvQm8Rqrzk). Angle limit was set to 30 during auto-wobble script.
+
 ![](Images/PID_Profile.png)
 
 For the filter, removing the first lowpass and tightening the notch filters helped reduce delay while still cleaning the noise.
+
 ![](Images/FilterSettings.png)
 
 I also set the filter weights and q value to the following:
@@ -90,11 +100,13 @@ I also set the filter weights and q value to the following:
 `rpm_filter_q = 1000`
 
 Resulting first harmonics were still present, with **Roll** requiring a bit more attention, yet fairly solid from what I can tell.
+
 ![](Images/NoiseFiltering.png)
 ## Videos
 
-https://www.youtube.com/watch?v=yigupcZ6LEk
+[![](Images/Kumo-FlightFootage.BetaProgram.png)](https://www.youtube.com/watch?v=Ny0fuRnUhSA)
 
+[![](Images/KumoAlpha.png)](https://www.youtube.com/watch?v=yigupcZ6LEk)
 ## Authors
 The Kumo project was designed and contributed by:
 - [Kumoi](https://github.com/kumoishibo): primary designer
