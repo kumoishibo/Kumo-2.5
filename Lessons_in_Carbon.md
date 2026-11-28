@@ -6,7 +6,7 @@ Observing what has worked for other frame designs, and where failures tend to ha
 
 The early versions of the frame had led me to fear potential issues with thin long singular arm designs with substantial strain at the joint where the arm meets the body. To alleviate some of this, a dual arm design was selected to better brace against impacts.
 
-![](Images/StarFrameAnalysis.mp4)
+![](Images/StarFrameAnalysis.gif)
 
 However, as Carbon Fiber is an anisotropic composite, much of the strength comes from the direction of the fibers, with most frames being made of bidirectional plates. Because of this, any deviation off the primary axis yields a substantial loss of rigidity, tensile strength and durability in crashes.
 
