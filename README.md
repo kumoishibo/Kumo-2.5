@@ -27,7 +27,7 @@ My vision for this project was to create an open-source frame design that could 
 - Squished X geometry (4mm stubbier to get the props a bit less in frame)
 - Slam deck to keep center of gravity along propeller line
 - Rigid Design
-- Camera mount designed for 25/35deg HDZero Lux. Also compatible with the [Kayoumini camera mounts ](https://www.printables.com/model/1330393-kayoumini-camera-tpu-print-support)
+- Camera mount designed for 25/35deg HDZero Lux. Also compatible with the [Kayoumini camera mounts ](https://www.printables.com/model/833046-kayoumini-25-tpu-collection)
 ## Design
 ![](Images/Kumo-Beta.png)
 ### Name
